@@ -1,1 +1,0 @@
-We know a log yet we know nothing about cats!
